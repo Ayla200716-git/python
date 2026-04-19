@@ -1,0 +1,80 @@
+#tap2
+'''a=int(input())
+b=int(input())
+S=a*b
+print(S)'''
+#tap3
+'''a=int(input())
+b=int(input())
+c=int(input())
+V=a*b*c
+S=2*(a*b+a*c+b*c)
+print(V,S)'''
+#tap4
+'''r=int(input())
+h=int(input())
+import math
+V=r**2*h*math.pi
+print(V)'''
+#tap5
+'''import math
+a=int(input())
+b=int(input())
+bucaq=int(input())
+radian=math.radians(bucaq)
+S=round(0.5*a*b*math.sin(radian),2)
+print(S)'''
+#tap6
+'''a=int(input())
+b=int(input())
+c=int(input())
+cem=a+b+c
+hasil=a*b*c
+ededi_orta=hasil/3
+print(cem,hasil,ededi_orta)'''
+#tap7
+'''from random import*
+x=randint(1000,10000)
+a=x//1000
+b=x//100%10
+c=x//10%10
+d=x%10
+cem=a**2+b**2+c**2+d**2
+hasil=a**2*b**2*c**2*d**2
+print(x)
+print(a,b,c,d)
+print(cem,hasil)'''
+#tap8
+'''from random import*
+y=uniform(6.5,10.5)
+x=uniform(6.5,10.5)
+hasil=round(x*y,2)
+print(x,y,hasil)'''
+#tap9
+'''from random import*
+x=randint(10000,100000)
+a=x//10000
+b=x//1000%10
+c=x//100%10
+d=x//10%10
+e=x%10
+print(x)
+print(a,a**2)
+print(b,b**2)
+print(c,c**2)
+print(d,d**2)
+print(e,e**2)'''
+#tap10?
+'''from random import*
+x=uniform(-1,1)
+y=uniform(-1,1)
+a=round(x,3)
+b=round(y,3)
+print(x,y,a,b)'''
+#tap11
+'''x=int(input())
+a=x//100
+b=x//10%10
+c=x%10
+print(x)
+print(a,b,c, sep=",")'''
